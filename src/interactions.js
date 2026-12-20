@@ -278,16 +278,6 @@ function roomInteractions({
     if (tabs.includes(e.target)) tabs[next].focus()
     select(next)
   })
-  const clock = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'Europe/Prague',
-    hour: '2-digit',
-    minute: '2-digit',
-  })
-  function showTime() {
-    $('time').textContent = clock.format(new Date())
-    window.setTimeout(showTime, 60000 - (Date.now() % 60000))
-  }
-  showTime()
   return { navigate, update, afterRender, positionStars, pick }
 }
 

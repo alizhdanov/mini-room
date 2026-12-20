@@ -25,7 +25,7 @@ test('room navigation, visibility and pose continuity', () => {
     '#christmas': { checked: false },
     main: { clientWidth: 1200, clientHeight: 800 },
   }
-  for (const selector of ['canvas', '#home', '#back', '#note', '#hint', '#glints', 'time'])
+  for (const selector of ['canvas', '#home', '#back', '#note', '#hint', '#glints'])
     elements[selector] = element()
   elements.canvas.addEventListener = (name, handler) => (elements.canvas[name] = handler)
   elements.canvas.getBoundingClientRect = () => ({
@@ -44,7 +44,7 @@ test('room navigation, visibility and pose continuity', () => {
   }
   Object.assign(globalThis, {
     document,
-    window: { addEventListener() {}, setTimeout() {} },
+    window: { addEventListener() {} },
     devicePixelRatio: 1,
     matchMedia: () => ({ matches: false }),
     requestAnimationFrame() {},

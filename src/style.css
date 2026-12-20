@@ -104,24 +104,6 @@ h1 {
 #home span {
   margin-top: 0.21em;
 }
-#city {
-  margin: 7px 0 0 5px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  letter-spacing: 0.055em;
-  color: #e5c7bc;
-  font-variant-numeric: tabular-nums;
-}
-#city svg {
-  width: 14px;
-  fill: var(--gold);
-}
-#city time:before {
-  content: '·';
-  padding-right: 8px;
-}
 #season {
   position: absolute;
   right: var(--edge);
@@ -279,9 +261,6 @@ nav button[aria-pressed='true']:after {
 body[data-detail] #back {
   display: block;
 }
-body[data-detail] #city {
-  display: none;
-}
 .star {
   position: absolute;
   pointer-events: none;
@@ -338,10 +317,6 @@ body[data-detail] #city {
   }
   h1 {
     font-size: 26px;
-  }
-  #city {
-    margin-top: 5px;
-    font-size: 11px;
   }
   #back {
     font-size: 15px;
@@ -448,6 +423,6 @@ body[data-detail] .credit {
   inset: 40% 10% auto;
   text-align: center;
 }
-body[data-unavailable] :is(footer, #season, #city, canvas) {
+body[data-unavailable] :is(footer, #season, canvas) {
   display: none;
 }
