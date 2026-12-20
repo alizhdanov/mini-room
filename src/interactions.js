@@ -102,9 +102,9 @@ function roomInteractions({
   const notes = [
     '',
     'I make things for the web. Usually with an espresso nearby.',
-    '“One more chapter” is how I lose an hour.',
-    'I put the controller down for a month and forget how to parry.',
-    'I bought a 3D printer. Now I print things for the printer.',
+    'Buying books slightly faster than I read them.',
+    'Finally playing GTA VI. Doing absolutely everything except the main quest.',
+    'Only 7 hours left to find out if it fits.',
   ]
   const hint = $('#hint'),
     note = $('#note')
