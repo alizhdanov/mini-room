@@ -1,6 +1,10 @@
 # Mini Room
 
-A little corner of my Prague apartment, built with Three.js. I started with the curve of the bay window and ended up animating the filament guide on my 3D printer.
+I got caught up in the hype around the GPT-6.3 Astra release and wanted to see how well it could handle 3D. So I tried to recreate my living room in Three.js.
+
+Yes, I vibe coded this. The first prompt got me a pretty strange apartment. What worked was going piece by piece, starting with the curve of the bay window. Somewhere along the way I ended up animating the filament guide on my 3D printer.
+
+I’m sharing the code mostly for inspiration. If you’re building your own little world, feel free to borrow a chair, a camera transition or the entire printer.
 
 [Visit the room](https://mini-room.netlify.app/) · [Ali Zhdanov](https://alizhdanov.dev/)
 
