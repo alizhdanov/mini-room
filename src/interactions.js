@@ -101,7 +101,7 @@ function roomInteractions({
   ]
   const notes = [
     '',
-    'I make things for the web. Usually with an espresso nearby.',
+    'Freshly brewed Geisha and a few opinions from my agents.',
     'Buying books slightly faster than I read them.',
     'Finally playing GTA VI. Doing absolutely everything except the main quest.',
     'Only 7 hours left to find out if it fits.',
